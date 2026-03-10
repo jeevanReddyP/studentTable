@@ -106,7 +106,7 @@ function App() {
   return (
     <Routes>
       <Route
-        path="/"
+        path="/StudentForm"
         element={
           <CreateStudent
             addStudent={addStudent}
@@ -116,7 +116,7 @@ function App() {
         }
       />
       <Route
-        path="/StudentTable"
+        path="/"
         element={
           <StudentTable
             students={filteredStudents}

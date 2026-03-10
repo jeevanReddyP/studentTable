@@ -50,14 +50,14 @@ addStudent(newStudent);
     setAge("");
     setEmailError("");
 
-    navigate("/StudentTable");
+    navigate("/");
   }
 
   return (
     <div className="bg-blue-200 min-h-screen">
       <button
         className="text-black p-2 rounded-2xl cursor-pointer"
-        onClick={() => navigate("/StudentTable")}
+        onClick={() => navigate("/")}
       >
         Students Table
       </button>

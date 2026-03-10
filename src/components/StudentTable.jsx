@@ -22,7 +22,7 @@ function StudentTable({
         <h1 className="text-3xl font-bold text-white">Students Table</h1>
 
         <button
-          onClick={() => navigate("/")}
+          onClick={() => navigate("/StudentForm")}
           className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded"
         >
           Add Student
@@ -77,7 +77,7 @@ function StudentTable({
                   <button
                     onClick={() => {
                       EditStudent(student.id);
-                      navigate("/");
+                      navigate("/StudentForm");
                     }}
                     className="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded"
                   >
